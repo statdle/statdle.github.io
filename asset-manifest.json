@@ -1,16 +1,27 @@
 {
   "files": {
-    "main.css": "/static/css/main.823ffd6b.css",
-    "main.js": "/static/js/main.9840041e.js",
+    "main.css": "/static/css/main.2c5338e7.css",
+    "main.js": "/static/js/main.e7ea5393.js",
+    "static/js/519.21c8fe70.chunk.js": "/static/js/519.21c8fe70.chunk.js",
+    "static/css/577.f0a12c05.chunk.css": "/static/css/577.f0a12c05.chunk.css",
+    "static/js/577.226aadd6.chunk.js": "/static/js/577.226aadd6.chunk.js",
     "index.html": "/index.html",
-    "static/media/help.svg": "/static/media/help.8a2faa64e1fdbdf3070e2b5950dc6dc1.svg",
-    "static/media/results.svg": "/static/media/results.89406559d5a0112bf1e53bc8a7f8729f.svg",
-    "static/media/close.svg": "/static/media/close.604f17ae9e7f7ab96de76a3408313180.svg",
-    "main.823ffd6b.css.map": "/static/css/main.823ffd6b.css.map",
-    "main.9840041e.js.map": "/static/js/main.9840041e.js.map"
+    "static/media/table.svg": "/static/media/table.e6632ec3888b073cdc91464dd5630378.svg",
+    "static/media/help.svg": "/static/media/help.70e70c3011d1d9a56fd227a07fd3f4e9.svg",
+    "static/media/faq.svg": "/static/media/faq.9ebbd3ac42db8914e722237f85eb8f6c.svg",
+    "static/media/close.svg": "/static/media/close.946c330da830c12201224bf8f21708f3.svg",
+    "static/media/feedback.svg": "/static/media/feedback.ffaa5df6496ee809a22577319c466fe0.svg",
+    "static/media/results.svg": "/static/media/results.7e159be5419f3de71597d86e6d212729.svg",
+    "static/media/next.svg": "/static/media/next.d84126d992f8d04e4bfbe87290a5c3ae.svg",
+    "static/media/prev.svg": "/static/media/prev.38d7208cbfc5faaaf89cd44811a2e9f3.svg",
+    "main.2c5338e7.css.map": "/static/css/main.2c5338e7.css.map",
+    "main.e7ea5393.js.map": "/static/js/main.e7ea5393.js.map",
+    "519.21c8fe70.chunk.js.map": "/static/js/519.21c8fe70.chunk.js.map",
+    "577.f0a12c05.chunk.css.map": "/static/css/577.f0a12c05.chunk.css.map",
+    "577.226aadd6.chunk.js.map": "/static/js/577.226aadd6.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.823ffd6b.css",
-    "static/js/main.9840041e.js"
+    "static/css/main.2c5338e7.css",
+    "static/js/main.e7ea5393.js"
   ]
 }
