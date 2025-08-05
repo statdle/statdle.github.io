@@ -1,5 +1,8 @@
 import React from "react";
-import Plot from "react-plotly.js";
+import createPlotlyComponent from "react-plotly.js/factory";
+import Plotly from "../../services/plotly-custom";
+
+const Plot = createPlotlyComponent(Plotly);
 
 // props: stats
 const GuessDistribution = ({ tally, played, currentScore }) => {

@@ -1,12 +1,13 @@
-import React from "react";
+import React, { lazy, Suspense } from "react";
 
 import StatsDisplay from "./StatsDisplay";
 import WinCountries from "./GuessedCountries";
-import GuessDistribution from "./GuessDistribution";
+// import GuessDistribution from "./GuessDistribution";
 import ShareSection from "./ShareSection";
-
 import "./modalWin.scss";
 import Close from "../../assets/icons/close.svg";
+
+const GuessDistribution = lazy(() => import("./GuessDistribution"));
 const FocusTrap = require("focus-trap-react");
 
 class ModalWin extends React.Component {
@@ -41,11 +42,13 @@ class ModalWin extends React.Component {
             {...this.props}
             totalGuessedCountries={stats.totalGuessedCountries}
           />
-          <GuessDistribution
-            tally={stats.tally}
-            played={stats.played}
-            currentScore={this.props.hasWon ? this.props.history.length : 11}
-          />
+          <Suspense fallback={<h4>loading...</h4>}>
+            <GuessDistribution
+              tally={stats.tally}
+              played={stats.played}
+              currentScore={this.props.hasWon ? this.props.history.length : 11}
+            />
+          </Suspense>
           <WinCountries
             history={this.props.history}
             hasWon={this.props.hasWon}
@@ -59,7 +62,9 @@ class ModalWin extends React.Component {
           <p className="info__text">
             finish playing today's game for sharing options
           </p>
-          <GuessDistribution tally={stats.tally} played={stats.played} />
+          <Suspense fallback={<h4>loading...</h4>}>
+            <GuessDistribution tally={stats.tally} played={stats.played} />
+          </Suspense>
           <WinCountries history={this.props.history} hasWon={false} />
         </>
       );
